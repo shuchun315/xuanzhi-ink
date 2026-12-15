@@ -213,7 +213,7 @@ window.__ModuleLoader__.load({
     const SETTINGS_COPY = {
       zh: {
         nav: '宣纸墨韵',
-        title: '宣纸墨韵',
+        title: '宣纸墨韵 · 宣纸皮肤',
         intro: '选一款纸面底纹，调出合眼的浓淡。改动即时生效，深、浅色分别呈现。',
         textureTitle: '底纹样式',
         textureDesc: '四款纸面质感，都只轻轻留在纸上。',
@@ -245,7 +245,7 @@ window.__ModuleLoader__.load({
       },
       en: {
         nav: 'Xuan paper and ink',
-        title: 'Xuan paper and ink',
+        title: 'Xuan Paper Skin · Xuanzhi Ink',
         intro: 'Pick a paper texture and tune the tint. Changes apply at once in light and dark.',
         textureTitle: 'Texture design',
         textureDesc: 'Four quiet paper surfaces.',

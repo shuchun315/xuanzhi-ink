@@ -1,6 +1,6 @@
 {
   "name": "@local/xuanzhi-ink",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Xuan Paper Skin — warm rice-paper and ink theme for the DeepSeek Harness web client, with four textures, adjustable grain and colour depth.",
   "type": "module",

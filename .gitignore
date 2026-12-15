@@ -1,0 +1,7 @@
+# Private, real-session screenshots: never commit these.
+previews/
+
+# Local or generated artefacts.
+node_modules/
+*.log
+.DS_Store
